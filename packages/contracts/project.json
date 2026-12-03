@@ -1,0 +1,1 @@
+{"name": "contracts", "root": "packages/contracts", "sourceRoot": "packages/contracts/src", "projectType": "library", "targets": {"typecheck": {"executor": "nx:run-commands", "options": {"command": "pnpm typecheck"}}}}

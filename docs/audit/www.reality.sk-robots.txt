@@ -1,0 +1,67 @@
+# Version: 2.2 | Generated: 2026-11-16
+# Source: @is/global-robots — do not edit manually, edit in package
+
+User-agent: *
+Disallow: /facebook-conversion-api/
+Disallow: /facebook-tsv-export
+Disallow: /modal/
+Disallow: /app-api/
+Disallow: /dokoncenie-registracie
+Disallow: /aktivacia
+Disallow: /hladania/
+Disallow: /moj-ucet/
+Disallow: /api/
+Disallow: /TSPD/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: claude-web
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+User-agent: AlibabaBot
+Disallow: /
+
+User-agent: AliyunSecBot
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Sogou
+Disallow: /
+
+User-agent: 360Spider
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+Sitemap: https://www.reality.sk/sitemap.xml

@@ -1,0 +1,1 @@
+insert into public.sources(code,base_url,enabled,config) values ('nehnutelnosti','https://www.nehnutelnosti.sk',false,'{"audit":"incomplete"}'),('topreality','https://www.topreality.sk',false,'{"audit":"incomplete","requestsPerMinute":10}'),('reality','https://www.reality.sk',false,'{"audit":"incomplete"}') on conflict(code) do nothing;

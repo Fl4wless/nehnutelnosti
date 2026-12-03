@@ -1,0 +1,32 @@
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: infra/docker/Dockerfile
+      target: build
+    command: pnpm dev:web
+    ports: ['5173:5173']
+    env_file: ../.env
+  api:
+    build:
+      context: ..
+      dockerfile: infra/docker/Dockerfile
+    command: node dist/server/api/src/local.mjs
+    ports: ['3001:3001']
+    env_file: ../.env
+    extra_hosts: ['host.docker.internal:host-gateway']
+    healthcheck:
+      test: ['CMD', 'node', '-e', "fetch('http://localhost:3001/api/health').then(r=>process.exit(r.ok?0:1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  worker:
+    build:
+      context: ..
+      dockerfile: infra/docker/Dockerfile
+    env_file: ../.env
+    extra_hosts: ['host.docker.internal:host-gateway']
+    restart: unless-stopped
+    stop_grace_period: 30s
+    mem_limit: 512m
+    cpus: 1

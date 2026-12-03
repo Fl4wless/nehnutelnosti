@@ -1,0 +1,13 @@
+import { z } from 'zod';
+export const Source = z.enum(['nehnutelnosti','topreality','reality']);
+export type SourceCode = z.infer<typeof Source>;
+const number = z.number().finite().nonnegative().nullable();
+export const Listing = z.object({ source: Source, externalId:z.string().min(1), url:z.url(), title:z.string().min(1), description:z.string(), price:number, currency:z.enum(['EUR','unknown']), rooms:number, usableArea:number, landArea:number, municipality:z.string().nullable(), houseType:z.enum(['detached','semi_detached','terraced','unknown']), transaction:z.enum(['sale','rent','unknown']), intent:z.enum(['offer','demand','unknown']), raw:z.record(z.string(),z.unknown()) });
+export type Listing = z.infer<typeof Listing>;
+export const Profile = z.object({ municipalities:z.array(z.string()).nullable(), minUsableArea:number, minLandArea:number, maxD1Seconds:number, maxTrnavaSeconds:number, maxBudget:z.number().positive().default(350000), minRooms:z.number().int().min(4).default(4) });
+export type Profile = z.infer<typeof Profile>;
+export const RunRequest = z.object({source:Source.optional(),profileId:z.uuid()});
+export const Feedback = z.object({rating:z.enum(['relevant','maybe','not_relevant']),reasons:z.array(z.string().max(100)).max(20),comment:z.string().max(2000).optional()});
+export const Job = z.object({schema_version:z.literal(1),job_id:z.uuid(),run_id:z.uuid(),entity_id:z.string(),attempt:z.number().int().nonnegative()});
+export const CostRange = z.object({low:z.number().finite().nonnegative(),high:z.number().finite().nonnegative()}).refine(x=>x.low<=x.high,'Invalid range');
+export const Evaluation = z.object({scores:z.record(z.string(),z.number().min(0).max(100).nullable()),costs:z.record(z.string(),CostRange.nullable()),evidence:z.array(z.string()),risks:z.array(z.string()),unknownFields:z.array(z.string()),uncertainty:z.string()});

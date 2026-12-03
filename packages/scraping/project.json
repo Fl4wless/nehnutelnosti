@@ -1,0 +1,1 @@
+{"name": "scraping", "root": "packages/scraping", "sourceRoot": "packages/scraping/src", "projectType": "library", "targets": {"typecheck": {"executor": "nx:run-commands", "options": {"command": "pnpm typecheck"}}}}

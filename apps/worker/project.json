@@ -1,0 +1,1 @@
+{"name": "worker", "root": "apps/worker", "sourceRoot": "apps/worker/src", "projectType": "application", "targets": {"typecheck": {"executor": "nx:run-commands", "options": {"command": "pnpm typecheck"}}}}

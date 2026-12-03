@@ -1,0 +1,50 @@
+# Verzia: 2.0 | Vygenerované: 2026-08-13
+# Zdroj: @is/global-robots — nemodifikovať ručne, upraviť v balíku
+
+User-agent: *
+Disallow: /admin
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: claude-web
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+User-agent: AlibabaBot
+Disallow: /
+
+User-agent: AliyunSecBot
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Sogou
+Disallow: /
+
+User-agent: 360Spider
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+Sitemap: https://www.topreality.sk/sitemap.xml
+Request-rate: 10/1m

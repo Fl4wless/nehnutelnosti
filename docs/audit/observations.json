@@ -1,0 +1,130 @@
+[
+  {
+    "url": "https://www.nehnutelnosti.sk/detail/JupJ5CRk5vn/halo-reality-predaj-rodinny-dom-zvolen-s-panaromatickym-vyhladom-exkluzivne-halo-reality",
+    "http": 200,
+    "bytes": 529418,
+    "title": "HALO reality - Predaj, rodinný dom Zvolen, s panaromatickým výhľadom - EXKLUZÍVNE HALO REALITY | Nehnutelnosti.sk",
+    "jsonLdTypes": [
+      "Accommodation",
+      "BreadcrumbList",
+      "BusinessFunction",
+      "ContactPoint",
+      "ImageObject",
+      "ItemPage",
+      "ListItem",
+      "Offer",
+      "Organization",
+      "Person",
+      "Place",
+      "PostalAddress",
+      "PriceSpecification",
+      "Product",
+      "QuantitativeValue",
+      "RealEstateAgent",
+      "WebSite"
+    ],
+    "paginationLinks": []
+  },
+  {
+    "url": "https://www.topreality.sk/rodinny-dom-k204.html",
+    "http": 200,
+    "bytes": 222333,
+    "title": "Rodinný dom   :: TOP Reality",
+    "jsonLdTypes": [
+      "BreadcrumbList",
+      "ContactPoint",
+      "ListItem",
+      "Organization",
+      "Website"
+    ],
+    "paginationLinks": [
+      "/?page=forgotten_password",
+      "/?page=edit_estate",
+      "https://www.topreality.sk/?page=edit_estate"
+    ]
+  },
+  {
+    "url": "https://www.topreality.sk/simi-real-utulny-rd-po-rekonstrukcii-r9437846.html",
+    "http": 200,
+    "bytes": 125779,
+    "title": "TOP Reality - SIMI real - útulný RD po rekonštrukcii",
+    "jsonLdTypes": [
+      "BreadcrumbList",
+      "ContactPoint",
+      "ListItem",
+      "Organization",
+      "RealEstateListing",
+      "Website"
+    ],
+    "paginationLinks": [
+      "/?page=forgotten_password",
+      "/?page=edit_estate",
+      "https://www.topreality.sk/?page=edit_estate"
+    ]
+  },
+  {
+    "url": "https://www.reality.sk/domy/predaj/",
+    "http": 200,
+    "bytes": 490662,
+    "title": " TOP ponuka domov na predaj  ",
+    "jsonLdTypes": [
+      "BreadcrumbList",
+      "ContactPoint",
+      "Event",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "Offer",
+      "Organization",
+      "Place",
+      "PostalAddress",
+      "QuantitativeValue",
+      "VirtualLocation",
+      "WebPage",
+      "WebSite"
+    ],
+    "paginationLinks": [
+      "https://www.reality.sk/domy/predaj/?page=2",
+      "/domy/predaj/?page=2",
+      "/domy/predaj/?page=3",
+      "/domy/predaj/?page=4",
+      "/domy/predaj/?page=5"
+    ]
+  },
+  {
+    "url": "https://www.reality.sk/domy/predaj-kompletne-zrekonstruovaneho-3-izboveho-rodinneho-domu-galanta-hody/JukSLODQ_u7/",
+    "http": 200,
+    "bytes": 135540,
+    "title": "Rodinný dom, Galanta, Slovensko, 196 500 €, 4242310875 | Reality.sk",
+    "jsonLdTypes": [
+      "BreadcrumbList",
+      "ContactPoint",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "Offer",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "Product",
+      "QuantitativeValue",
+      "Residence",
+      "SingleFamilyResidence",
+      "Thing",
+      "WebSite"
+    ],
+    "paginationLinks": []
+  },
+  {
+    "url": "https://www.reality.sk/pravidla/",
+    "http": 200,
+    "bytes": 112222,
+    "title": "Aktuálna ponuka bytov a domov na predaj alebo prenájom | Reality.sk",
+    "jsonLdTypes": [
+      "BreadcrumbList",
+      "ContactPoint",
+      "ListItem",
+      "Organization",
+      "WebSite"
+    ],
+    "paginationLinks": []
+  }
+]

@@ -1,0 +1,1 @@
+{"name": "db", "root": "packages/db", "sourceRoot": "packages/db/src", "projectType": "library", "targets": {"typecheck": {"executor": "nx:run-commands", "options": {"command": "pnpm typecheck"}}}}
